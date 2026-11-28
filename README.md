@@ -33,4 +33,4 @@ The repos below are in progress. Each one ships with Docker, a Helm chart, CI an
 
 ### Contact
 
-📫 eduardo@qtbit.com.br · [LinkedIn](https://linkedin.com/in/eduardo-quantum) · [YouTube](https://www.youtube.com/@Eduardo-Quantum)
+📫 eduardo@quant1.com.br · [LinkedIn](https://linkedin.com/in/eduardo-quantum) · [YouTube](https://www.youtube.com/@Eduardo-Quantum)
